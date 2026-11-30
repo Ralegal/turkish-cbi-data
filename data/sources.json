@@ -13,7 +13,7 @@
   },
   "name": "Turkish citizenship by investment: primary source index",
   "description": "Machine-readable index of the primary legal instruments, official statistical publications and official statements behind the datasets in this repository. Every figure published here is traceable to an entry in this file.",
-  "asOf": "2026-11-25",
+  "asOf": "2026-11-30",
   "license": "CC BY 4.0",
   "repository": "https://github.com/Ralegal/turkish-cbi-data",
   "maintainer": {
@@ -871,6 +871,309 @@
       "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5237.pdf",
       "verification": "official_text_located",
       "lastChecked": "2026-11-20"
+    },
+    {
+      "id": "cbk-418",
+      "kind": "amending_instrument",
+      "titleEn": "Presidential Decision No. 418",
+      "number": "418",
+      "instrument": "Cumhurbaskani Karari",
+      "amends": "regulation-2010-139",
+      "resmiGazete": {
+        "date": "2018-12-07",
+        "issue": "30618"
+      },
+      "publisher": "Cumhurbaskanligi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2018/12/20181207.htm",
+      "note": "The URL is the index page of the Resmi Gazete issue of 7 December 2018.",
+      "verification": "official_reference_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "cbk-7938",
+      "kind": "amending_instrument",
+      "titleEn": "Presidential Decision No. 7938",
+      "number": "7938",
+      "instrument": "Cumhurbaskani Karari",
+      "amends": "regulation-2010-139",
+      "resmiGazete": {
+        "date": "2023-12-12",
+        "issue": "32397"
+      },
+      "publisher": "Cumhurbaskanligi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2023/12/20231212-31.pdf",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "law-7579",
+      "kind": "statute",
+      "titleEn": "Law No. 7579 amending the Land Registry Law, certain other laws and Decree-Law No. 375",
+      "number": "7579",
+      "resmiGazete": {
+        "date": "2026-05-22",
+        "issue": "33261"
+      },
+      "publisher": "Turkiye Buyuk Millet Meclisi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260522-1.htm",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "law-7584",
+      "kind": "statute",
+      "titleEn": "Law No. 7584 amending the Soil Conservation and Land Use Law and certain other laws",
+      "number": "7584",
+      "resmiGazete": {
+        "date": "2026-06-20",
+        "issue": "33286"
+      },
+      "publisher": "Turkiye Buyuk Millet Meclisi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260620-2.htm",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "tkgm-kilavuz",
+      "kind": "administrative_guidance",
+      "titleTrNative": "Yönetmelik Hakkında Kılavuz",
+      "titleEn": "TKGM guide to the citizenship Regulation (Yönetmelik Hakkında Kılavuz)",
+      "resmiGazete": null,
+      "publisher": "Tapu ve Kadastro Genel Mudurlugu (TKGM)",
+      "versions": [
+        {
+          "version": "2023-01-01",
+          "readFrom": "https://tdub.org.tr/uploads/documents/1671526911_296f6c9b9555969e3035.pdf",
+          "note": "Copy hosted by TDUB."
+        },
+        {
+          "version": "2024-02-01",
+          "readFrom": "https://tdub.org.tr/uploads/documents/1707827905_4d36b6ebe014618e6691.pdf",
+          "note": "Copy hosted by TDUB."
+        },
+        {
+          "version": "2024-12-09",
+          "readFrom": "https://web.archive.org/web/20260717175806/https://www.tkgm.gov.tr/sites/default/files/2024-12/Kilavuz-2.pdf",
+          "note": "Version annexed to Circular 2024/4, archived copy of the TKGM file."
+        }
+      ],
+      "url": "https://www.tkgm.gov.tr/sites/default/files/2024-12/Kilavuz-2.pdf",
+      "archiveUrl": "https://web.archive.org/web/20260717175806/https://www.tkgm.gov.tr/sites/default/files/2024-12/Kilavuz-2.pdf",
+      "note": "TKGM’s file host does not serve the guide directly, so each version is read from a copy.",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "tkgm-dab",
+      "kind": "official_publication",
+      "titleEn": "TKGM announcement on the currency conversion certificate (döviz alım belgesi) in acquisitions by foreign individuals",
+      "publisher": "Tapu ve Kadastro Genel Mudurlugu (TKGM)",
+      "url": "https://www.tkgm.gov.tr/duyurular/yabanci-gercek-kisi-edinimlerinde-doviz-alim-belgesi-hakkinda-duyuru",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "tkgm-2024-12-11",
+      "kind": "official_publication",
+      "titleEn": "TKGM announcement on Circular 2024/4 and its guide",
+      "dated": "2024-12-11",
+      "publisher": "Tapu ve Kadastro Genel Mudurlugu (TKGM)",
+      "url": "https://www.tkgm.gov.tr/yabanci-isler-dairesi-baskanligi/haberler/turk-vatandasligi-kanunu-uygulama-yonetmeligi-hk-20244-sayili-genelge",
+      "note": "States that the amended circular and guide apply from 9 December 2024.",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "tkgm-2026-09-29",
+      "kind": "official_publication",
+      "titleEn": "TKGM announcements of 29 September 2026 on the update of Circular 2024/2 and the amendment of Circular 2024/4",
+      "dated": "2026-09-29",
+      "publisher": "Tapu ve Kadastro Genel Mudurlugu (TKGM)",
+      "url": "https://www.tkgm.gov.tr/duyurular/20242-sayili-genelge-guncellemesi-hakkinda-duyuru",
+      "note": "The URL is the announcement on Circular 2024/2. The announcement on Circular 2024/4 is at https://www.tkgm.gov.tr/duyurular/20244-sayili-genelge-degisikligi-hakkinda-duyuru.",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "tkgm-tariff-2026",
+      "kind": "official_publication",
+      "titleTrNative": "Döner Sermaye Ücretlerine İlişkin Tarife Cetveli",
+      "titleEn": "TKGM 2026 revolving fund fee tariff (Döner Sermaye Ücretlerine İlişkin Tarife Cetveli)",
+      "dated": "2025-12-31",
+      "inForceFrom": "2026-01-01",
+      "publisher": "Tapu ve Kadastro Genel Mudurlugu (TKGM)",
+      "url": "https://www.tkgm.gov.tr/doner-sermaye-isletme-mudurlugu/haberler/doner-sermaye-isletme-mudurlugu-2026-yili-doner-sermaye-ucretlerine-iliskin-tarife-cetveli",
+      "note": "In force from 1 January 2026. Item 1.11 sets the flat charge in a transfer to which a foreigner is a party.",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "spk-tariff-2026",
+      "kind": "official_publication",
+      "titleEn": "Capital Markets Board (SPK) minimum fee tariff for valuation reports, 2026",
+      "resmiGazete": {
+        "date": "2025-12-31",
+        "issue": "33124"
+      },
+      "publisher": "Sermaye Piyasasi Kurulu (SPK)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2025/12/20251231M6-14.pdf",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "yourkeyturkiye",
+      "kind": "official_publication",
+      "titleEn": "TKGM Your Key Türkiye: acquiring citizenship through property",
+      "publisher": "Tapu ve Kadastro Genel Mudurlugu (TKGM)",
+      "url": "https://yourkeyturkiye.gov.tr/vatandaslik-kazanimi",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "icisleri-2026-08-04",
+      "kind": "official_statement",
+      "titleEn": "Ministry of Interior press statement of 4 August 2026 on the forged valuation operation and irregular citizenship decisions",
+      "dated": "2026-08-04",
+      "publisher": "Icisleri Bakanligi",
+      "url": "https://www.icisleri.gov.tr/sahte-degerlemeekspertiz-operasyonu-ve-usulsuz-vatandaslik-islemleri-hakkinda-basin-aciklamasi",
+      "note": "Also listed, with quotations, under icisleri-bakanligi-statements.",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "icisleri-2026-09-21",
+      "kind": "official_statement",
+      "titleEn": "Ministry of Interior press statement of 21 September 2026",
+      "dated": "2026-09-21",
+      "publisher": "Icisleri Bakanligi",
+      "url": "https://www.icisleri.gov.tr/basin-aciklamasi-21-09",
+      "note": "Also listed under icisleri-bakanligi-statements.",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "nvi-dw-2026",
+      "kind": "official_statement",
+      "titleEn": "NVİ citizenship acquisition and loss figures, 2016 to 2025",
+      "dated": "2026-08-09",
+      "url": null,
+      "note": "NVİ figures released through ministerial statements. No NVİ or Göç İdaresi table publishes this series. Reported by DW Türkçe on 9 August 2026 (https://www.dw.com/tr/t%C3%BCrkiyede-ka%C3%A7-yabanc%C4%B1-yat%C4%B1r%C4%B1m-kar%C5%9F%C4%B1l%C4%B1%C4%9F%C4%B1nda-vatanda%C5%9Fl%C4%B1k-ald%C4%B1/a-78289435); the same figures are reproduced by T24 (https://t24.com.tr/gundem/turkiyede-kac-yabanci-yatirim-yoluyla-vatandaslik-aldi,1340815).",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "ciftci-2026-05-29",
+      "kind": "official_statement",
+      "titleEn": "Interior Minister Mustafa Çiftçi, statement of 29 May 2026 on the investment route",
+      "dated": "2026-05-29",
+      "url": null,
+      "note": "No text of this statement was located on icisleri.gov.tr. Reported by ABC Gazetesi on 9 August 2026 (https://abcgazetesi.com.tr/ekonomi/yatirimla-turk-vatandasi-olan-yabancilarin-sayisi-aciklandi-174-bini-gecti-870029).",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "yerlikaya-2024-08",
+      "kind": "official_statement",
+      "titleEn": "Then Interior Minister Ali Yerlikaya, interview of August 2024 on naturalised persons under temporary protection",
+      "dated": "2024-08-14",
+      "url": null,
+      "note": "Reported by A Haber on 14 August 2024, from the SABAH interview (https://www.ahaber.com.tr/gundem/2024/08/14/yurda-girislerde-yeni-donem-basliyor-turkiyede-kac-suriyeli-var-bakan-yerlikaya-acikladi-takipsiz-suriyeli-kalmayacak).",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "surak-imi-daily",
+      "kind": "official_statement",
+      "titleEn": "Interior Ministry figures to end-2019, cited in the work of Kristin Surak (LSE)",
+      "url": null,
+      "note": "Reported by IMI Daily on 6 August 2026 (https://www.imidaily.com/europe/turkey-revokes-6134-cbi-citizenships-in-program-wide-sweep/).",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "press-2018-2021-grants",
+      "kind": "secondary_report",
+      "titleEn": "Property-route citizenship grants, 2018 to 2021",
+      "url": null,
+      "note": "A secondary press reproduction of official figures. The outlet is not yet recorded with a link.",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "chp-ozel-2020",
+      "kind": "official_statement",
+      "titleEn": "NVİ data on property-route citizenship by nationality, released by CHP deputy group chair Özgür Özel",
+      "dated": "2020-12-12",
+      "url": null,
+      "note": "Reported by Yön Haber on 12 December 2020 (https://yonhaber.com/siyaset/250-bin-dolara-turk-vatandasligi/).",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "eva-2023",
+      "kind": "secondary_report",
+      "titleEn": "EVA Gayrimenkul Değerleme analysis of citizenship-purpose property purchases, first half of 2023",
+      "dated": "2023-08-14",
+      "url": null,
+      "note": "A private-sector analysis, not an official figure. Reported by Capital on 14 August 2023 (https://www.capital.com.tr/haberler/tum-haberler/vatandaslik-hakki-icin-yabancilar-hangi-sehirleri-tercih-etti).",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "imi-daily-2021-03",
+      "kind": "secondary_report",
+      "titleEn": "Guideline amendment of around 22 March 2021: one property supports one citizenship acquisition",
+      "url": null,
+      "note": "The rule itself is in the TKGM guide, item 7 (see tkgm-kilavuz); the date of the amendment rests on this report. Reported by IMI Daily on 25 March 2021 (https://www.imidaily.com/editors-picks/the-same-property-cannot-be-used-twice-to-qualify-for-turkish-citizenship-new-guidelines-clarify/).",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "imi-daily-2026-06",
+      "kind": "secondary_report",
+      "titleEn": "Analysis of the 2026 property statutes and the citizenship framework",
+      "dated": "2026-06-26",
+      "url": null,
+      "note": "Published by IMI Daily on 26 June 2026 (https://www.imidaily.com/opinion/what-turkiyes-2026-property-laws-actually-change-for-citizenship-buyers/).",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "hawker-2025",
+      "kind": "secondary_report",
+      "titleEn": "Earlier enforcement phase of September 2025, 451 investors",
+      "url": null,
+      "note": "An industry attribution (CIP Turkey co-founder Aran Hawker), not an official figure. Reported by IMI Daily on 6 August 2026 (https://www.imidaily.com/europe/turkey-revokes-6134-cbi-citizenships-in-program-wide-sweep/).",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "gurlek-2026",
+      "kind": "official_statement",
+      "titleEn": "Justice Minister Akın Gürlek, statements on the amounts in the two prosecution waves",
+      "url": null,
+      "note": "Reported by NTV (https://www.ntv.com.tr/turkiye/galeri-usulsuz-vatandaslik-sorusturmasi-bakan-gurlek-72-kisi-gozaltinda-30-sirkete-kayyum-atandi-1742800).",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "aa-2026-09",
+      "kind": "official_statement",
+      "titleEn": "Detentions and court decisions in the second prosecution wave",
+      "url": null,
+      "note": "Court decisions on detention are not published; Anadolu Agency is the state news agency. Reported by Anadolu Agency on 21 September 2026 (https://www.aa.com.tr/tr/gundem/istanbul-merkezli-usulsuz-vatandaslik-operasyonunda-73-zanli-yakalandi/4062988), 24 September 2026 (https://www.aa.com.tr/tr/gundem/istanbul-merkezli-usulsuz-vatandaslik-operasyonunda-yakalanan-52-supheliye-tutuklama-talebi-/4068309) and 25 September 2026 (https://www.aa.com.tr/tr/gundem/istanbul-merkezli-usulsuz-vatandaslik-operasyonunda-yakalanan-33-supheli-tutuklandi/4068739).",
+      "verification": "secondary",
+      "lastChecked": "2026-11-27"
+    },
+    {
+      "id": "goc-2022-05-16",
+      "kind": "official_publication",
+      "titleEn": "Göç İdaresi announcement on closed neighbourhoods (Mahalle Kapatma Duyurusu)",
+      "dated": "2022-05-16",
+      "publisher": "Icisleri Bakanligi",
+      "url": "https://www.goc.gov.tr/mahalle-kapatma-duyurusu-hk",
+      "verification": "official_text_located",
+      "lastChecked": "2026-11-27"
     }
   ],
   "datasetSourceMap": {
@@ -895,7 +1198,8 @@
       "tkgm-genelge-2024-4",
       "cbk-5072",
       "law-7394",
-      "tkgm-genelge-2024-2"
+      "tkgm-genelge-2024-2",
+      "tkgm-tariff-2026"
     ],
     "data/document-checklist.json": [
       "law-5901",
@@ -922,7 +1226,19 @@
       "cbk-106",
       "cbk-5554",
       "tkgm-genelge-2024-2",
-      "tkgm-genelge-2024-4"
+      "tkgm-genelge-2024-4",
+      "icisleri-2026-08-04",
+      "icisleri-2026-09-21",
+      "nvi-dw-2026",
+      "ciftci-2026-05-29",
+      "yerlikaya-2024-08",
+      "surak-imi-daily",
+      "press-2018-2021-grants",
+      "chp-ozel-2020",
+      "eva-2023",
+      "hawker-2025",
+      "gurlek-2026",
+      "aa-2026-09"
     ],
     "data/apostille-countries.json": [
       "hcch-1961"
