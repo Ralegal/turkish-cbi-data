@@ -29,23 +29,23 @@
     {
       "title": "Rüzgar Sevimli",
       "role": "author",
-      "organization": "Ra Legal",
+      "organization": "RA Legal",
       "path": "https://ralegal.com.tr/team/ruzgar-sevimli"
     },
     {
-      "title": "Ra Legal",
+      "title": "RA Legal",
       "role": "publisher",
       "email": "info@ralegal.com.tr",
       "path": "https://ralegal.com.tr"
     },
     {
-      "title": "Ra Legal",
+      "title": "RA Legal",
       "role": "maintainer",
       "email": "info@ralegal.com.tr",
       "path": "https://github.com/Ralegal/turkish-cbi-data"
     }
   ],
-  "citation": "Sevimli, R. and Ra Legal (2026). Turkish Citizenship by Investment: Open Data. Zenodo. https://doi.org/10.5281/zenodo.24372293",
+  "citation": "Sevimli, R. and RA Legal (2026). Turkish Citizenship by Investment: Open Data. Zenodo. https://doi.org/10.5281/zenodo.24372293",
   "sources": [
     {
       "title": "Turkish Citizenship Law No. 5901 and its implementing Regulation",

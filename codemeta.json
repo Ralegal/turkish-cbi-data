@@ -33,13 +33,13 @@
       "url": "https://ralegal.com.tr/team/ruzgar-sevimli",
       "affiliation": {
         "@type": "Organization",
-        "name": "Ra Legal",
+        "name": "RA Legal",
         "url": "https://ralegal.com.tr"
       }
     },
     {
       "@type": "Organization",
-      "name": "Ra Legal",
+      "name": "RA Legal",
       "url": "https://ralegal.com.tr",
       "email": "info@ralegal.com.tr",
       "address": {
@@ -51,13 +51,13 @@
   ],
   "maintainer": {
     "@type": "Organization",
-    "name": "Ra Legal",
+    "name": "RA Legal",
     "url": "https://ralegal.com.tr",
     "email": "info@ralegal.com.tr"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Ra Legal",
+    "name": "RA Legal",
     "url": "https://ralegal.com.tr"
   },
   "spatialCoverage": "Türkiye",

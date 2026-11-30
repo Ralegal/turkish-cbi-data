@@ -27,9 +27,9 @@ abstract: >-
 authors:
   - family-names: "Sevimli"
     given-names: "Rüzgar"
-    affiliation: "Ra Legal"
+    affiliation: "RA Legal"
     country: TR
-  - name: "Ra Legal"
+  - name: "RA Legal"
     city: "Istanbul"
     country: TR
     website: "https://ralegal.com.tr"
@@ -59,7 +59,7 @@ identifiers:
     value: "https://ralegal.com.tr/data/turkish-cbi-open-data"
     description: "The dataset rendered in full by its publisher"
 contact:
-  - name: "Ra Legal"
+  - name: "RA Legal"
     city: "Istanbul"
     country: TR
     email: "info@ralegal.com.tr"
