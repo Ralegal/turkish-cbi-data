@@ -176,6 +176,9 @@ whichever one a tool reads, it names the same authors:
 | [`datapackage.json`](datapackage.json) | Frictionless Data tools: describes each file, its format and the CSV schema |
 | [`codemeta.json`](codemeta.json) | CodeMeta and schema.org consumers, software and data catalogues |
 
+What changed in each release is in [`CHANGELOG.md`](CHANGELOG.md), with a
+dated note per release in [`releases/`](releases/).
+
 ## Methodology and limits
 
 Figures come from the primary instruments and official publications indexed in
@@ -198,7 +201,7 @@ GitHub renders a **Cite this repository** button from
 [`CITATION.cff`](CITATION.cff). In text:
 
 > Sevimli, R. and RA Legal (2026). *Turkish Citizenship by Investment: Open
-> Data*, version 1.4.2. https://doi.org/10.5281/zenodo.24372293
+> Data*, version 1.4.3. https://doi.org/10.5281/zenodo.24372293
 
 BibTeX:
 
@@ -207,7 +210,7 @@ BibTeX:
   title     = {Turkish Citizenship by Investment: Open Data},
   author    = {Sevimli, R{\\"u}zgar and {RA Legal}},
   year      = {2026},
-  version   = {1.4.2},
+  version   = {1.4.3},
   doi       = {10.5281/zenodo.24372293},
   publisher = {RA Legal},
   address   = {Istanbul, T\"urkiye},
