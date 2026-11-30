@@ -8,7 +8,7 @@ attached to each route, government transaction costs, the documents an
 application requires, and published statistics on acquisitions and foreign
 property purchases.
 
-Published and maintained by [Ra Legal](https://ralegal.com.tr), a law firm in
+Published and maintained by [RA Legal](https://ralegal.com.tr), a law firm in
 Istanbul. Licensed **CC BY 4.0**: reuse it anywhere, including commercially,
 with attribution.
 
@@ -160,7 +160,7 @@ checked against another source because no other source states it.
 - **Automatic 25 per cent uplift on valuations**: not used. No primary text; described as unreliable by practitioners.
 - **Real-estate threshold rising to USD 600,000 or USD 500,000**: not used. Never enacted. The consolidated Regulation still reads USD 400,000.
 
-Each of these is a statement by Ra Legal, Istanbul, maintainer of this dataset.
+Each of these is a statement by RA Legal, Istanbul, maintainer of this dataset.
 Where a figure is absent the series must not be interpolated; where a circulating
 figure is rejected the reason is given so the judgement can be disagreed with.
 
@@ -175,6 +175,9 @@ whichever one a tool reads, it names the same authors:
 | [`.zenodo.json`](.zenodo.json) | Zenodo, when a release is archived under the DOI |
 | [`datapackage.json`](datapackage.json) | Frictionless Data tools: describes each file, its format and the CSV schema |
 | [`codemeta.json`](codemeta.json) | CodeMeta and schema.org consumers, software and data catalogues |
+
+What changed in each release is in [`CHANGELOG.md`](CHANGELOG.md), with a
+dated note per release in [`releases/`](releases/).
 
 ## Methodology and limits
 
@@ -197,19 +200,19 @@ change: check the `asOf` field in each file, and the Resmî Gazete for amendment
 GitHub renders a **Cite this repository** button from
 [`CITATION.cff`](CITATION.cff). In text:
 
-> Sevimli, R. and Ra Legal (2026). *Turkish Citizenship by Investment: Open
-> Data*, version 1.4.2. https://doi.org/10.5281/zenodo.24372293
+> Sevimli, R. and RA Legal (2026). *Turkish Citizenship by Investment: Open
+> Data*, version 1.4.3. https://doi.org/10.5281/zenodo.24372293
 
 BibTeX:
 
 ```bibtex
 @dataset{ralegal_turkish_cbi_data_2026,
   title     = {Turkish Citizenship by Investment: Open Data},
-  author    = {Sevimli, R{\\"u}zgar and {Ra Legal}},
+  author    = {Sevimli, R{\\"u}zgar and {RA Legal}},
   year      = {2026},
-  version   = {1.4.2},
+  version   = {1.4.3},
   doi       = {10.5281/zenodo.24372293},
-  publisher = {Ra Legal},
+  publisher = {RA Legal},
   address   = {Istanbul, T\"urkiye},
   license   = {CC-BY-4.0},
   url       = {https://ralegal.com.tr/data/turkish-cbi-open-data}
@@ -240,7 +243,7 @@ Canonical page for the statistics: https://ralegal.com.tr/turkish-cbi-statistics
 ## Maintainers
 
 This repository is compiled and maintained by **Av. Rüzgar Sevimli**, attorney,
-and **Ra Legal**, her law firm in Istanbul, Türkiye. She is registered with the
+and **RA Legal**, her law firm in Istanbul, Türkiye. She is registered with the
 Istanbul Bar Association (İstanbul Barosu):
 
 | Name | Role | Bar | Registration |
@@ -258,7 +261,7 @@ immigration, residence and work permits; real estate; banking and finance;
 corporate; litigation.
 
 **Address**
-Ra Legal, Nurol Tower, Kat 21, İzzetpaşa Mahallesi, Yeni Yol Caddesi No: 3,
+RA Legal, Nurol Tower, Kat 21, İzzetpaşa Mahallesi, Yeni Yol Caddesi No: 3,
 Şişli, Istanbul, Türkiye
 
 **Contact**
