@@ -5,6 +5,23 @@ Each release is a new version under the concept DOI
 note for each release is in [`releases/`](releases/). Releases before 1.4.3 are
 described in the commit history.
 
+## 1.4.4 (25 December 2026)
+
+Patch release. The observed processing times are revised; no other figure
+changed and no file changed shape.
+
+- `data/processing-times.json` gives the end-to-end range, from the completed
+  investment to the citizenship decision, as 26 to 35 weeks, about 6 to 8
+  months. It was 16 to 42 weeks, about 4 to 10 months.
+- Investment to certificate of conformity is 4 to 6 weeks (was 2 to 8), with
+  `queryAfter` at 9 (was 12). Filing to decision is 20 to 25 weeks (was 12 to
+  30), with `queryAfter` at 36 (was 43). The residence permit stage stays at 2
+  to 4 weeks, with `queryAfter` at 6.
+- `asOf` and `decidedOn` in that file are 25 December 2026. The figures remain
+  RA Legal's observations, not official ones.
+
+Release note: [`releases/2026-12-25-1.4.4.md`](releases/2026-12-25-1.4.4.md).
+
 ## 1.4.3 (30 November 2026)
 
 Patch release. No figure changed and no file changed shape.
