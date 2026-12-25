@@ -12,17 +12,17 @@
     "note": "Figures are dated and each names the instrument it comes from. General information about Turkish law, not legal advice."
   },
   "description": "Observed durations per stage of a Turkish citizenship-by-investment file, as seen by RA Legal. These are not official figures. No Turkish authority publishes an end-to-end processing time and no statute sets a deadline; the only official artefact is the Ankara Governorship service-standards row, which covers one stage. Published so that the figure quoted on ralegal.com.tr, in the connector and here is one figure.",
-  "asOf": "2026-11-11",
+  "asOf": "2026-12-25",
   "basis": "observed",
   "unit": "weeks",
-  "decidedOn": "2026-11-11",
+  "decidedOn": "2026-12-25",
   "stages": [
     {
       "id": "investment",
       "label": "Investment completed to certificate of conformity",
-      "low": 2,
-      "high": 8,
-      "queryAfter": 12
+      "low": 4,
+      "high": 6,
+      "queryAfter": 9
     },
     {
       "id": "residence",
@@ -34,17 +34,17 @@
     {
       "id": "filed",
       "label": "Citizenship file submitted to the citizenship decision",
-      "low": 12,
-      "high": 30,
-      "queryAfter": 43
+      "low": 20,
+      "high": 25,
+      "queryAfter": 36
     }
   ],
   "endToEnd": {
-    "lowWeeks": 16,
-    "highWeeks": 42,
-    "lowMonths": 4,
-    "highMonths": 10,
-    "label": "About 4 to 10 months from the completed investment to the citizenship decision"
+    "lowWeeks": 26,
+    "highWeeks": 35,
+    "lowMonths": 6,
+    "highMonths": 8,
+    "label": "About 6 to 8 months from the completed investment to the citizenship decision"
   },
   "queryAfterRule": "A wait is treated as materially delayed once it exceeds the stage high bound by 40 per cent. queryAfter is the first whole number of weeks that exceeds it.",
   "caveats": [
